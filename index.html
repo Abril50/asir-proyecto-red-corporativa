@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyecto ASIR - Red Corporativa</title>
-
+    <img src="assets/topologia.png"
+     alt="Topología de red"
+     class="hero-image">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -30,6 +32,56 @@
             margin-top: 10px;
         }
 
+        .hero{
+    background: linear-gradient(135deg,#0d47a1,#1565c0);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    color:white;
+    font-weight:normal;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.hero-buttons .btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 24px;
+    background:white;
+    color:#0d47a1;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-buttons .btn:hover{
+    background:#f5f5f5;
+}
+
+.hero-image{
+    max-width:900px;
+    width:100%;
+    margin-top:30px;
+    border-radius:10px;
+    box-shadow:0 4px 20px rgba(0,0,0,.25);
+}
         .container {
             max-width: 1100px;
             margin: auto;
@@ -81,10 +133,30 @@
 </head>
 
 <body>
+<header class="hero">
+    <div class="hero-content">
+        <h1>Proyecto Final ASIR</h1>
 
-<header>
-    <h1>Proyecto Final ASIR</h1>
-    <p>Diseño e Implementación de una Infraestructura de Red Corporativa Segura</p>
+        <h2>Diseño e Implementación de una Infraestructura de Red Corporativa</h2>
+
+        <p>
+            Proyecto desarrollado por Diego Manuel Abril Cervera
+            dentro del ciclo formativo de Administración de Sistemas
+            Informáticos en Red (ASIR).
+        </p>
+
+        <div class="hero-buttons">
+            <a href="./docs/memoria/" class="btn">📖 Ver Memoria</a>
+
+            <a href="./diagramas/" class="btn">🖧 Diagramas</a>
+
+            <a href="https://github.com/Abril50/asir-proyecto-red-corporativa"
+               class="btn"
+               target="_blank">
+                💻 Repositorio
+            </a>
+        </div>
+    </div>
 </header>
 
 <div class="container">
@@ -105,19 +177,21 @@
         </p>
     </div>
 
-    <div class="card">
-        <h2>Tecnologías Utilizadas</h2>
-        <ul>
-            <li>Windows Server</li>
-            <li>Active Directory</li>
-            <li>Linux</li>
-            <li>pfSense</li>
-            <li>GNS3</li>
-            <li>DNS y DHCP</li>
-            <li>VLANs y Routing</li>
-            <li>Monitorización de sistemas</li>
-        </ul>
-    </div>
+<div class="card">
+    <h2>Tecnologías utilizadas</h2>
+
+    <ul>
+        <li>Windows Server 2022</li>
+        <li>Active Directory</li>
+        <li>DNS y DHCP</li>
+        <li>Linux Debian</li>
+        <li>pfSense</li>
+        <li>GNS3</li>
+        <li>Proxmox VE</li>
+        <li>VLANs y Routing</li>
+        <li>Monitorización de sistemas</li>
+    </ul>
+</div>
 
     <div class="card">
         <h2>Recursos del Proyecto</h2>
