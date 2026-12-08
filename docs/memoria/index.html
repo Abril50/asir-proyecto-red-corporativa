@@ -206,12 +206,22 @@ Añade aquí las conclusiones finales.
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
 <script>
-fetch('00_planificación.md')
-  .then(response => response.text())
-  .then(text => {
-    document.getElementById('planificacion').innerHTML =
-      marked.parse(text);
-  });
+const archivos = {
+  planificacion: '00_planificación.md',
+  introduccion: '01_introduccion.md',
+  requisitos: '02_analisis_requisitos.md',
+  arquitectura: '03_diseño_arquitectura.md',
+  implementacion: '04_Implementación.md'
+};
+
+for (const [id, archivo] of Object.entries(archivos)) {
+    fetch(archivo)
+        .then(r => r.text())
+        .then(md => {
+            document.getElementById(id).innerHTML =
+                marked.parse(md);
+        });
+}
 </script>
 </body>
 </html>
