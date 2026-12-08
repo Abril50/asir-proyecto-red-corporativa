@@ -2,13 +2,146 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyecto ASIR - Red Corporativa</title>
-</head>
-<body>
-    <h1>Proyecto ASIR - Red Corporativa</h1>
-    <p>Autor: Diego Manuel Abril Cervera</p>
 
-    <h2>Descripción</h2>
-    <p>Diseño e implementación de una infraestructura de red corporativa segura.</p>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,.1);
+        }
+
+        h2 {
+            color: #0d47a1;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0d47a1;
+            color: white;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #1565c0;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #263238;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Proyecto Final ASIR</h1>
+    <p>Diseño e Implementación de una Infraestructura de Red Corporativa Segura</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Autor</h2>
+        <p><strong>Diego Manuel Abril Cervera</strong></p>
+        <p>Ciclo Formativo de Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)</p>
+    </div>
+
+    <div class="card">
+        <h2>Descripción del Proyecto</h2>
+        <p>
+            Este proyecto desarrolla una infraestructura de red corporativa segura
+            para una empresa ficticia, incorporando segmentación mediante VLAN,
+            servicios de directorio, seguridad perimetral, monitorización y
+            buenas prácticas de administración de sistemas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Tecnologías Utilizadas</h2>
+        <ul>
+            <li>Windows Server</li>
+            <li>Active Directory</li>
+            <li>Linux</li>
+            <li>pfSense</li>
+            <li>GNS3</li>
+            <li>DNS y DHCP</li>
+            <li>VLANs y Routing</li>
+            <li>Monitorización de sistemas</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Recursos del Proyecto</h2>
+
+        <div class="buttons">
+            <a class="btn" href="https://github.com/Abril50/asir-proyecto-red-corporativa" target="_blank">
+                Ver Repositorio GitHub
+            </a>
+
+            <a class="btn" href="./docs/memoria/" target="_blank">
+                Ver Memoria
+            </a>
+
+            <a class="btn" href="./diagramas/" target="_blank">
+                Ver Diagramas
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 · Proyecto Final ASIR · Diego Manuel Abril Cervera
+</footer>
+
 </body>
 </html>
