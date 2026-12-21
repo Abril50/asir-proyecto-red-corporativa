@@ -97,6 +97,22 @@ El sistema operativo principal del equipo (Windows 11) se mantuvo instalado en u
      <img width="1907" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/52f25163-5529-4087-a136-2ae87529a35c" />
      
 
+## 4.5 Implementación inicial del firewall pfSense
+Para implementar la seguridad perimetral de la infraestructura corporativa de TechMarbella Solutions S.L., se ha desplegado pfSense Community Edition 2.9.2 mediante la plataforma de simulación GNS3.
+El firewall se ejecuta mediante QEMU en el servidor GNS3 alojado en una máquina virtual Ubuntu Server dentro de Proxmox VE.
+Durante la instalación se realizaron las siguientes operaciones:
+
+- Importación de la appliance de pfSense en GNS3.
+- Configuración de los recursos de la máquina virtual.
+- Instalación de pfSense CE 2.9.2.
+- Configuración de la interfaz WAN mediante DHCP.
+- Configuración de la interfaz LAN con dirección 192.168.100.1/24.
+- Activación del servicio DHCP para los equipos de la red interna.
+- Verificación del arranque correcto del firewall.
+La interfaz WAN obtuvo la dirección 192.168.122.206/24 mediante el nodo NAT de GNS3.
+La instalación finalizó correctamente y se comprobó el funcionamiento inicial del sistema mediante su consola de administración.
+En las siguientes fases se realizarán las pruebas de conectividad, la configuración de las VLAN corporativas, las políticas de seguridad y los mecanismos de alta disponibilidad previstos en el diseño.
+
 
     
  
