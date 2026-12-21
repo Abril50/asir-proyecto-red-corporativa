@@ -117,6 +117,9 @@ Muestro capturas realizadas en GNS3 de topología inicial con nat1 de la WAN  y 
 <img width="1918" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/52bc9aa6-02bc-45d1-8ebc-456b02e805fe" />
 Configuración QUEMU de PfSense.
 <img width="1919" height="1071" alt="imagen" src="https://github.com/user-attachments/assets/b60f43f5-7585-4c18-8538-b57f4ed195e0" />
+Consola e interfaces wan y lan configuradas en PfSense.
+<img width="1919" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/b116eda3-af7e-4e8a-844e-a77e3f850127" />
+
 
 
 
