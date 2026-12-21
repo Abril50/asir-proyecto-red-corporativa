@@ -113,7 +113,7 @@ La interfaz WAN obtuvo la dirección 192.168.122.206/24 mediante el nodo NAT de 
 La instalación finalizó correctamente y se comprobó el funcionamiento inicial del sistema mediante su consola de administración.
 En las siguientes fases se realizarán las pruebas de conectividad, la configuración de las VLAN corporativas, las políticas de seguridad y los mecanismos de alta disponibilidad previstos en el diseño.
 
-Muestro capturas realizadas en GNS3 
+Muestro capturas realizadas en GNS3 de topología inicial con nat1 de la WAN  y pfsense.
 
 
     
