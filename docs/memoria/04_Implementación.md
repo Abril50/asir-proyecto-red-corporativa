@@ -114,6 +114,8 @@ La instalación finalizó correctamente y se comprobó el funcionamiento inicial
 En las siguientes fases se realizarán las pruebas de conectividad, la configuración de las VLAN corporativas, las políticas de seguridad y los mecanismos de alta disponibilidad previstos en el diseño.
 
 Muestro capturas realizadas en GNS3 de topología inicial con nat1 de la WAN  y pfsense.
+<img width="1918" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/52bc9aa6-02bc-45d1-8ebc-456b02e805fe" />
+
 
 
     
