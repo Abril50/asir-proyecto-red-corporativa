@@ -146,7 +146,7 @@ Se verificó la comunicación con la puerta de enlace
 
 Se comprobó correctamente la resolución del dominio google.com.
 
-![Prueba de resolución DNS](../imagenes/pruebas_pfsense/prueba_dns.jpg)
+![Prueba de resolución DNS](../imagenes/pruebas_pfsense/pruebas_dns.jpg)
 
 
 
