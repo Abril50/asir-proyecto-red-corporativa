@@ -127,26 +127,26 @@ VPCS conectado a la interfaz LAN del firewall pfSense.
 
 #### Topología del laboratorio
 
-../imagenes/pruebas_pfsense/topologia-pfsense.png
+../imagenes/pruebas_pfsense/topologia-pfsense.jpg
 
 #### Comprobación DHCP
 
 El equipo recibió automáticamente la dirección 192.168.100.100/24.
 
-../imagenes/pruebas_pfsense/prueba-dhcp.png
+../imagenes/pruebas_pfsense/prueba-dhcp-conectividad-lan.jpg
 
 #### Conectividad LAN e Internet
 
 Se verificó la comunicación con la puerta de enlace
 192.168.100.1 y con la dirección pública 8.8.8.8.
 
-../imagenes/pruebas_pfsense/prueba-conectividad.png
+../imagenes/pruebas_pfsense/prueba-conectividad-internet-pfsense(2).jpg
 
 #### Resolución DNS
 
 Se comprobó correctamente la resolución del dominio google.com.
 
-../imagenes/pruebas_pfsense/prueba-dns.png
+../imagenes/pruebas_pfsense/prueba_dns.jpg
 
 
 
