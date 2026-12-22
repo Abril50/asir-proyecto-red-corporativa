@@ -120,7 +120,33 @@ Configuración QUEMU de PfSense.
 Consola e interfaces wan y lan configuradas en PfSense.
 <img width="1919" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/b116eda3-af7e-4e8a-844e-a77e3f850127" />
 
+### Pruebas de conectividad de pfSense
 
+Se han realizado pruebas de conectividad utilizando un equipo
+VPCS conectado a la interfaz LAN del firewall pfSense.
+
+#### Topología del laboratorio
+
+../imagenes/pruebas_pfsense/topologia-pfsense.png
+
+#### Comprobación DHCP
+
+El equipo recibió automáticamente la dirección 192.168.100.100/24.
+
+../imagenes/pruebas_pfsense/prueba-dhcp.png
+
+#### Conectividad LAN e Internet
+
+Se verificó la comunicación con la puerta de enlace
+192.168.100.1 y con la dirección pública 8.8.8.8.
+
+../imagenes/pruebas_pfsense/prueba-conectividad.png
+
+#### Resolución DNS
+
+Se comprobó correctamente la resolución del dominio google.com.
+
+../imagenes/pruebas_pfsense/prueba-dns.png
 
 
 
