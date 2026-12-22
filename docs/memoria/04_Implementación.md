@@ -127,7 +127,7 @@ VPCS conectado a la interfaz LAN del firewall pfSense.
 
 #### Topología del laboratorio
 
-../imagenes/pruebas_pfsense/topologia-pfsense.jpg
+![Topología del laboratorio pfSense](../imagenes/pruebas_pfsense/topologia-pfsense.jpg)
 
 #### Comprobación DHCP
 
