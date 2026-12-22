@@ -140,7 +140,7 @@ El equipo recibió automáticamente la dirección 192.168.100.100/24.
 Se verificó la comunicación con la puerta de enlace
 192.168.100.1 y con la dirección pública 8.8.8.8.
 
-![Prueba de conectividad a Internet](../imagenes/pruebas_pfsense/prueba-conectividad-internet-pfsense(2).jpg)
+![Prueba de conectividad a Internet](../imagenes/pruebas_pfsense/prueba-conectividad-internet-pfsense.jpg)
 
 #### Resolución DNS
 
